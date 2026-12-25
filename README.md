@@ -12,10 +12,8 @@ repository creation, file uploading,
 and basic project management.
 
 ## Files Included
-1. index.html
-2. style.css
-3. notes.txt
-4. README.md
+1.c programmong
+2. README.md
 
 ## Conclusion
 This assignment helped me understand
